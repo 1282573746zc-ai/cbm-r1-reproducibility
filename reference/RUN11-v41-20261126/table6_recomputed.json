@@ -1,0 +1,33 @@
+{
+  "age_viol_share_excl_sing": 0.43336724313326547,
+  "age_viol_share_all": 0.436,
+  "wc_viol_share_excl_sing": 0.3107142857142857,
+  "wc_viol_share_all": 0.3165,
+  "wc_first_positive_gridpoint_all": 0.7388159079539769,
+  "wc_first_positive_gridpoint_excl_sing": 1.390794397198599,
+  "drawdown_MPa": 22.815861013099692,
+  "peak_age_d": 160.14757378689345,
+  "peak_fc": 65.34879640288099,
+  "trough_age_d": 315.10705352676337,
+  "trough_fc": 42.5329353897813,
+  "stats_wc": [
+    0.748,
+    0.324
+  ],
+  "stats_FA": [
+    52.01,
+    63.71
+  ],
+  "stats_SP": [
+    6.13,
+    6.05
+  ],
+  "stats_Age": [
+    46.05,
+    61.65
+  ],
+  "stats_fc": [
+    36.15,
+    16.8
+  ]
+}

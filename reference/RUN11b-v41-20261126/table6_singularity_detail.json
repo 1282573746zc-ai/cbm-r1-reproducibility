@@ -1,0 +1,45 @@
+{
+  "n_grid": 2000,
+  "age_singularity_center_d": 46.05,
+  "age_singularity_band_d": [
+    43.06303151575788,
+    49.072036018009
+  ],
+  "age_n_excl_sing": 1966,
+  "age_n_near_sing": 34,
+  "age_viol_n_excl_sing": 852,
+  "age_viol_n_all": 872,
+  "age_viol_pct_excl_sing": 43.33672431332655,
+  "age_viol_pct_all": 43.6,
+  "wc_singularity_center": 0.748,
+  "wc_singularity_band": [
+    0.732352676338169,
+    0.7638609304652326
+  ],
+  "wc_n_excl_sing": 1960,
+  "wc_n_near_sing": 40,
+  "wc_viol_n_excl_sing": 609,
+  "wc_viol_n_all": 633,
+  "wc_viol_pct_excl_sing": 31.071428571428573,
+  "wc_viol_pct_all": 31.65,
+  "wc_pos_intervals_all": [
+    [
+      0.7388159079539769,
+      0.7573976988494246,
+      24
+    ],
+    [
+      1.390794397198599,
+      1.882,
+      609
+    ]
+  ],
+  "wc_pos_intervals_excl_sing": [
+    [
+      1.390794397198599,
+      1.882,
+      609
+    ]
+  ],
+  "wc_pos_pct_near_sing_only": 60.0
+}

@@ -1,0 +1,30 @@
+{
+  "uci_row": 500,
+  "obs_wc": 0.409,
+  "obs_Age_d": 28.0,
+  "obs_Pi_scm": 0.15345005149314783,
+  "obs_Pi_ab": 1.1484999999999999,
+  "peak_age_d": 222.1645569620253,
+  "peak_fc": 74.34007483648095,
+  "trough_age_d": 365.0,
+  "trough_fc": 73.80477827578073,
+  "drawdown_MPa": 0.5352965607002176,
+  "discrete_p1": {
+    "n_records": 1,
+    "MVR_wc": 0.0,
+    "MVR_t": 0.0,
+    "MVR_union": 0.0,
+    "MVR_max": 0.0,
+    "nonfin_wc": 0,
+    "nonfin_t": 0,
+    "nonfin_any": 0,
+    "adj_wc": 0,
+    "adj_t": 0,
+    "below_lb_wc": 0,
+    "below_lb_t": 0,
+    "MVR_union_nf_as_viol": 0.0,
+    "MVR_union_finite_only": 0.0
+  },
+  "seed7_grouped_C": 45,
+  "seed7_grouped_expr": "(1/(((((log(t)*sand))^2 + exp(ab)) + 2.28)/(log(t) + (sqrt(((wc*slag_f) + (1.5*((sp_r*((ab - 0.19)*(wc/sp_r))) + 2.58))))/wc))))"
+}

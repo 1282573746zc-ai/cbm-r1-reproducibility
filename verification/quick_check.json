@@ -1,0 +1,17 @@
+{
+  "uci_rows": 1030,
+  "guangxi_rows": 1670,
+  "guangxi_sensitivity_exclusions": 56,
+  "published_eq8": {
+    "age_violations_outside_band": 852,
+    "wc_violations_outside_band": 609,
+    "drawdown_MPa": 22.815861013099692
+  },
+  "partitions": 80,
+  "ordered_index_lists": 240,
+  "model_split_checks": 50,
+  "gb_mean_nodes_Grouped": 11235.2,
+  "gb_mean_nodes_Random": 11069.6,
+  "paired_comparisons": 40,
+  "resamples_per_comparison": 30
+}

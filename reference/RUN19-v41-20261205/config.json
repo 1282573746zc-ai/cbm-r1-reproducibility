@@ -1,0 +1,14 @@
+{
+  "seeds": [
+    42,
+    0,
+    1,
+    7,
+    2024
+  ],
+  "kfold": {
+    "n_splits": 10,
+    "shuffle": true,
+    "random_state": 42
+  }
+}

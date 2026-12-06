@@ -1,0 +1,14 @@
+{
+  "n_raw_total": 1670,
+  "n_accel_gt0": 38,
+  "n_silica_fume_gt0": 18,
+  "n_both_gt0": 0,
+  "n_union_excluded": 56,
+  "n_remaining_raw": 1614,
+  "n_remaining_dedup": 1562,
+  "n_full_dedup": 1618,
+  "n_mixes_full": 719,
+  "n_mixes_remaining": 689,
+  "max_abs_delta_R2_all": 0.059932603312520705,
+  "max_abs_delta_R2_grouped": 0.059932603312520705
+}

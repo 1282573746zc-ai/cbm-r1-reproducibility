@@ -1,0 +1,6 @@
+{
+  "extrap_thresholds": {
+    "wc": 0.8,
+    "age": 90
+  }
+}

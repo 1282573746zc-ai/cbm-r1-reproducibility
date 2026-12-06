@@ -1,0 +1,13 @@
+{
+  "scm_strata": [
+    "No_SCM",
+    "FA_only",
+    "BFS_only",
+    "Both_SCM"
+  ],
+  "conv_starts": [
+    28,
+    56,
+    91
+  ]
+}

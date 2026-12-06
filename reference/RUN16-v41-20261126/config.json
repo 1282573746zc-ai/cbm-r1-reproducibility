@@ -1,0 +1,6 @@
+{
+  "target_fc_28d": 40.0,
+  "objective": "min_Cement",
+  "n_pool": 100000,
+  "seed": 42
+}
